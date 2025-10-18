@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         function palindrome(str){
+            var input = str.replace(/[^a-zA-Z0-9]/ig, '').toLowerCase();
+            var reversedstring = input.split('').reverse().join("");
+            if(input === reversedstring){
+                document.write(str + " is a palindrome <br>");
+                
+            }
+            else{
+document.write(str + " is not a palindrome <br>" );
+            }
+         }
+            palindrome("mom");
+             palindrome("Madam");
+                palindrome("hello");
+    </script>
+</body>
+</html>
